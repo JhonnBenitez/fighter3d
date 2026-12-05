@@ -1,0 +1,5 @@
+Poné acá las animaciones de Mixamo descargadas como FBX, "Without Skin", con "In Place" tildado:
+
+idle.fbx  walk.fbx  jump.fbx  light_attack.fbx  heavy_attack.fbx  block.fbx  hurt.fbx  ko.fbx
+
+Los nombres/rutas se pueden cambiar en el inspector de Fighter3D (grupo "Animaciones").
